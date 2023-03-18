@@ -14,7 +14,7 @@ Welcome to my CV page. Here, you will find a comprehensive overview of my academ
 Education
 ======
 * BSc in Computer Science, Delft University of Technology, Intelligent Data Analysis Track, 2020
-* MSc in Computer Science, Delft University of Technology, Artifial Intelligence Track, 2023 (expected)
+* MSc in Computer Science, Delft University of Technology, Artifial Intelligence Track, 2023 (thesis defended with grade 9.5 / 10)
 
 Teaching
 ======
