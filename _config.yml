@@ -81,7 +81,7 @@ analytics:
 author:
   name             : "Sander Gielisse"
   avatar           : "profile_pic.jpeg"
-  bio              : "Computer Vision Enthausiast"
+  bio              : "PhD Candidate @ Delft University of Technology & Computer Vision Enthausiast"
   location         : "The Netherlands"
   employer         : "Delft University of Technology"
   pubmed           :
@@ -114,6 +114,7 @@ author:
   xing             :
   youtube          :
   wikipedia        :
+  linkedin         : "sandergielisse"
 
 
 # Reading Files
