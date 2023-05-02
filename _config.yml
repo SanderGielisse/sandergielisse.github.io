@@ -82,8 +82,8 @@ author:
   name             : "Sander Gielisse"
   avatar           : "profile_pic.jpeg"
   bio              : "PhD Candidate @ Delft University of Technology & Computer Vision Enthausiast"
-  location         : "The Netherlands"
-  employer         : "Delft University of Technology"
+  location         : 
+  employer         : "Delft University of Technology, The Netherlands"
   pubmed           :
   googlescholar    :
   email            :
