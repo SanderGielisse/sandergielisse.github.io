@@ -8,8 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my academic web page! My name is Sander (A.S.) Gielisse, and I am a computer science student from the Netherlands, currently pursuing my studies in the field of artificial intelligence at Delft University of Technology. Specifically, I currently work at the Computer Vision Lab (as part of the Pattern Recognition and Bioinformatics group). As a native Dutch speaker, I am fluent in written and spoken Dutch, as well as English. On this page, you can find more information about my academic journey, research interests, and other professional pursuits.
+Welcome to my academic web page! My name is Alexander (A.S.) Gielisse (or just Sander for short). I am excited to announce that I have taken the first steps towards an exciting new journey. In early 2023, I have started my PhD program at TU Delft, where I will be focusing on implicit image representations at the Computer Vision Lab, which is part of the Pattern Recognition and Bioinformatics group. I find this field incredibly captivating, as I believe it holds great promise for the advancement of artificial intelligence. On this page, you can find more information about my academic journey, research interests, and other professional pursuits.
 
-I am thrilled to share that I will be embarking on a new adventure in early 2023, as I begin my PhD program at TU Delft. My research will center around implicit image representations, a fascinating area that I believe holds immense potential for the future of AI.
-
-Throughout my studies, I have always been passionate about learning and exploring new concepts, technologies, and methodologies. My web page serves as a platform for me to share my work, insights, and experiences with the academic community and beyond. Thank you for visiting my page, and I hope you find it informative and engaging!
+Thank you for visiting my page, and I hope you find it informative and engaging!
