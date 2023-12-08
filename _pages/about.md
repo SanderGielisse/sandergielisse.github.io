@@ -15,5 +15,6 @@ Thank you for visiting my page, and I hope you find it informative and engaging!
 ### News
 
 #### 2023
+- Our collabarative [research paper on Color Equivariant Convolutional Networks](https://arxiv.org/abs/2310.19368) got accepted to NeurIPS 2023.
 - I am a reviewer at [VIPriors (ICCV 23)](https://vipriors.github.io/).
 - I am a Local Chair at [NCCV 23](https://sites.google.com/view/nccv2023/).
