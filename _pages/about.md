@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my academic web page! My name is Alexander Gielisse (or just Sander for short). I am excited to announce that I have taken the first steps towards an exciting new journey. In early 2023, I have started my PhD program at TU Delft, where I will be focusing on implicit image representations at the Computer Vision Lab, which is part of the Pattern Recognition and Bioinformatics group. I find this field incredibly captivating, as I believe it holds great promise for the advancement of artificial intelligence. On this page, you can find more information about my academic journey, research interests, and other professional pursuits.
+Welcome to my academic web page! My name is Alexander Gielisse, or just Sander for short. I am excited to announce that I have taken the first steps towards an exciting new journey. In early 2023, I have started my PhD program at TU Delft, where I will be focusing on implicit image representations at the Computer Vision Lab, which is part of the Pattern Recognition and Bioinformatics group. I find this field incredibly captivating, as I believe it holds great promise for the advancement of artificial intelligence. On this page, you can find more information about my academic journey, research interests, and other professional pursuits.
 
 Thank you for visiting my page, and I hope you find it informative and engaging!
 
