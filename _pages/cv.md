@@ -14,12 +14,21 @@ Welcome to my CV page. Here, you will find a comprehensive overview of my academ
 Education
 ======
 * BSc in Computer Science, Delft University of Technology, Intelligent Data Analysis Track, 2020
-* MSc in Computer Science, Delft University of Technology, Artifial Intelligence Track, 2023 (thesis defended with grade 9.5 / 10)
-* PhD Candidate in Computer Science, Delft University of Technology, Artificial Intelligence, 2023 - current (ongoing)
+* MSc in Computer Science, Delft University of Technology, Artifial Intelligence Track, 2023 (thesis grade 9.5 / 10)
+* PhD in Computer Science, Delft University of Technology, Artificial Intelligence, 2023 - current (ongoing)
 
 Teaching
 ======
-As a result of pursuing an educational minor during my Bachelor's degree, I am a certified second degree high school mathematics teacher.
+* As a result of pursuing an educational minor during my Bachelor's degree, I am a certified second degree high school mathematics teacher.
+
+* I am head TA for the [CS4240 Deep Learning course edition 2023 - 2024](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=64273).
+
+* Currently supervising MSc students
+  * Paul Frolke: Diffusion Models for Optical Flow
+  * Pascal Benschop: When is depth useful for image segmentation?
+  * Joost Luijmes: Processing Local Implicit Neural Representations for Downstream Tasks
+  * Thomas Streefkerk: Meta-Learning Implicit Neural Representations
+
 
 Publications
 ======
