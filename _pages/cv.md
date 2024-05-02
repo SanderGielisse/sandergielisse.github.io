@@ -24,11 +24,11 @@ Teaching
 * I am head TA for the [CS4240 Deep Learning course edition 2023 - 2024](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=64273).
 
 * Currently supervising MSc students
-  * Paul Frolke: Diffusion Models for Optical Flow
+  * Paul Frolke: Diffusion techniques for Optical Flow
   * Pascal Benschop: When is depth useful for image segmentation?
-  * Joost Luijmes: Processing Local Implicit Neural Representations for Downstream Tasks
-  * Thomas Streefkerk: Meta-Learning Implicit Neural Representations
-
+  * Joost Luijmes: Processing Local Implicit Neural Representations
+  * Thomas Streefkerk: Optical Flow Detail Imbalance
+  * (soon) Byran He: Implicit CNN's
 
 Publications
 ======
