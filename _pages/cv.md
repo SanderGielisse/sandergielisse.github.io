@@ -23,7 +23,7 @@ Teaching
 
 * I am head TA for the [CS4240 Deep Learning course edition 2023 - 2024](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=64273).
 
-* I am head TA for the [
+* I am head TA for the [DSAIT4005 Machine and Deep Learning 2024 - 2025](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=70216).
  
 * [May 21st 2024] I gave lecture on Vision Transformers as part of TU Delft Course CS4245 Seminar Computer Vision by Deep Learning.
 
