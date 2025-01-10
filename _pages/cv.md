@@ -22,16 +22,22 @@ Teaching
 * As a result of pursuing an educational minor during my Bachelor's degree, I am a certified second degree high school mathematics teacher.
 
 * I am head TA for the [CS4240 Deep Learning course edition 2023 - 2024](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=64273).
+
+* I am head TA for the [
  
 * [May 21st 2024] I gave lecture on Vision Transformers as part of TU Delft Course CS4245 Seminar Computer Vision by Deep Learning.
 
-
-* Currently supervising MSc students
+* Graduated MSc students:
   * Paul Frolke: Diffusion techniques for Optical Flow
   * Pascal Benschop: When is depth useful for image segmentation?
   * Joost Luijmes: Processing Local Implicit Neural Representations
-  * Thomas Streefkerk: Optical Flow Detail Imbalance
-  * (soon) Byran He: Implicit CNN's
+  * Thomas Streefkerk: Optical Flow Out-Of-Frame Objects
+
+* Currently supervising MSc students
+  * Byran He: Implicit CNN's
+  * Alexandra Neagu: Implicit Depth
+  * Petter Reijalt: Optical Flow Evaluations
+
 
 Publications
 ======
