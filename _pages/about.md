@@ -15,7 +15,7 @@ Thank you for visiting my page, and I hope you find it informative and engaging!
 ### News
 
 #### 2025
-- I was a reviewer for [CVPR 2025](https://cvpr.thecvf.com/).
+- I am a reviewer for [CVPR 2025](https://cvpr.thecvf.com/).
 
 
 #### 2024
