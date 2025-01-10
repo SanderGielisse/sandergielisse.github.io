@@ -14,8 +14,17 @@ Thank you for visiting my page, and I hope you find it informative and engaging!
 
 ### News
 
+#### 2025
+- I was a reviewer for [CVPR 2025](https://cvpr.thecvf.com/)
+
+
 #### 2024
 - I gave lecture on Vision Transformers as part of TU Delft Course CS4245 Seminar Computer Vision by Deep Learning.
+- Joost, a Master's student I had the pleasure of supervising, has successfully graduated by defending his thesis on local INRs.
+- Thomas, a Master's student I had the pleasure of supervising, has successfully graduated by defending his thesis on out-of-frame movements in optical flow datasets.
+- Pascal, a Master's student I had the pleasure of supervising, has successfully graduated by defending his thesis on the usefulness of depth in image segmentation models.
+- Paul, a Master's student I had the pleasure of supervising, has successfully graduated by defending his thesis on using diffusion model techniques for optical flow.
+
 
 #### 2023
 - Collabarative [research paper on Color Equivariant Convolutional Networks](https://arxiv.org/abs/2310.19368) got accepted to NeurIPS 2023.
