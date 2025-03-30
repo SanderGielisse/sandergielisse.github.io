@@ -15,6 +15,8 @@ Thank you for visiting my page, and I hope you find it informative and engaging!
 ### News
 
 #### 2025
+- Our paper [End-to-End Implicit Neural Representations for Classification](https://arxiv.org/abs/2503.18123) got accepted to CVPR 2025.
+- Our paper [ARC: Anchored Representation Clouds for High-Resolution INR Classification](https://arxiv.org/abs/2503.15156) got accepted to ICLR 2025 Workshop on Weight Space Learning.
 - I am a reviewer for [CVPR 2025](https://cvpr.thecvf.com/).
 
 
@@ -27,6 +29,6 @@ Thank you for visiting my page, and I hope you find it informative and engaging!
 
 
 #### 2023
-- Collabarative [research paper on Color Equivariant Convolutional Networks](https://arxiv.org/abs/2310.19368) got accepted to NeurIPS 2023.
+- Our paper [Color Equivariant Convolutional Networks](https://arxiv.org/abs/2310.19368) got accepted to NeurIPS 2023.
 - I am a reviewer at [VIPriors (ICCV 23)](https://vipriors.github.io/).
 - I am a Local Chair at [NCCV 23](https://sites.google.com/view/nccv2023/).
