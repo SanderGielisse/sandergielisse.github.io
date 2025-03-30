@@ -18,7 +18,7 @@ Thank you for visiting my page, and I hope you find it informative and engaging!
 - Our paper [End-to-End Implicit Neural Representations for Classification](https://arxiv.org/abs/2503.18123) got accepted to CVPR 2025.
 - Our paper [ARC: Anchored Representation Clouds for High-Resolution INR Classification](https://arxiv.org/abs/2503.15156) got accepted to ICLR 2025 Workshop on Weight Space Learning.
 - I gave lecture on Vision Transformers as part of TU Delft Course DSAIT4125 Computer Vision.
-- I have released the [article version of my Master's thesis on ArXiv](https://arxiv.org/abs/2412.06439)
+- I have released the [article version of my Master's thesis on arXiv](https://arxiv.org/abs/2412.06439).
 - I am a reviewer for [CVPR 2025](https://cvpr.thecvf.com/).
 
 
