@@ -9,34 +9,47 @@ redirect_from:
 
 {% include base_path %}
 
-Welcome to my CV page. Here, you will find a comprehensive overview of my academic and professional achievements, as well as my skills and qualifications in the field of computer science.
+Welcome to my CV page. Here, you can find an overview of my education, teaching experience, supervision activities, and academic qualifications in computer science and artificial intelligence.
 
-Education
-======
+# Education
+
 * BSc in Computer Science, Delft University of Technology, Intelligent Data Analysis Track, 2020
-* MSc in Computer Science, Delft University of Technology, Artifial Intelligence Track, 2023 (thesis grade 9.5 / 10)
-* PhD in Computer Science, Delft University of Technology, Artificial Intelligence, 2023 - current (ongoing)
+* MSc in Computer Science, Delft University of Technology, Artificial Intelligence Track, 2023
+  Thesis: *Transformers for Convex Upsampling of Optical Flow*, graded 9.5 / 10
+* PhD in Artificial Intelligence, Delft University of Technology, 2023 – current
+  PhD Candidate at the Computer Vision Lab, supervised by Dr. J.C. van Gemert
 
-Teaching
-======
-* As a result of pursuing an educational minor during my Bachelor's degree, I am a certified second degree high school mathematics teacher.
-* I am head TA for the course [CS4240 Deep Learning edition 2023 - 2024](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=64273).
-* I am head TA for the course [DSAIT4005 Machine and Deep Learning 2024 - 2025](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=70216). 
-* I gave lecture on Vision Transformers as part of TU Delft Course CS4245 Seminar Computer Vision by Deep Learning.
-* I gave lecture on Vision Transformers as part of TU Delft Course DSAIT4125 Computer Vision (2024/25 Q3).
+# Teaching
 
+* Planned Head TA for DSAIT4005 Machine and Deep Learning 2026–2027.
+* Gave a lecture on Vision Transformers as part of the TU Delft course CS4245 Seminar Computer Vision by Deep Learning.
+* Gave lectures on Vision Transformers as part of the TU Delft course DSAIT4125 Computer Vision.
+* Head TA for [CS4240 Deep Learning 2023–2024](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=64273).
+* Head TA for [DSAIT4005 Machine and Deep Learning 2024–2025](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=70216).
+* Head TA for DSAIT4005 Machine and Deep Learning 2025–2026.
+* Certified second-degree high school mathematics teacher, obtained through the educational minor during my Bachelor's degree.
+
+# Supervision
 
 * Graduated MSc students:
-  * Paul Frolke: Diffusion techniques for Optical Flow
+
+  * Paul Frolke: Diffusion techniques for optical flow
   * Pascal Benschop: When is depth useful for image segmentation?
-  * Joost Luijmes: Processing Local Implicit Neural Representations
-  * Thomas Streefkerk: Optical Flow Out-Of-Frame Objects
+  * Joost Luijmes: Processing local implicit neural representations
+  * Thomas Streefkerk: Optical flow out-of-frame objects
+  * Byran He: Implicit CNNs
+  * Alexandra Neagu: Implicit depth
+  * Petter Reijalt: Optical flow evaluations
 
+* MSc students currently under supervision:
 
-* Currently supervising MSc students
-  * Byran He: Implicit CNN's
-  * Alexandra Neagu: Implicit Depth
-  * Petter Reijalt: Optical Flow Evaluations
+  * Soumen Sinha: How much data goes into learning transformations?
+  * Vladimir Rullens: Deformable implicit representations
+
+* Bachelor supervision:
+
+  * Bachelor group of five students: Do optical flow models generalize to the real world?
+
 
 
 Publications
