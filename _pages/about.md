@@ -16,19 +16,6 @@ Alongside my research, I am actively involved in teaching and supervision at TU 
 
 On this page, you can find more information about my research interests, publications, teaching, supervision, and other academic activities.
 
-### Research
-
-My PhD research centers on implicit neural representations for visual understanding. Recent work includes end-to-end implicit neural representations for image classification, high-resolution INR classification, and optical flow upsampling. I am also exploring deformable implicit representations, foveation in implicit neural representations, and how structure in neural weight spaces can support learning.
-
-### Teaching and supervision
-
-At TU Delft, I have contributed to several deep learning and computer vision courses. I served as Head TA for CS4240 Deep Learning and DSAIT4005 Machine and Deep Learning, where my responsibilities included exam design, question design, and coordination of PhD and MSc teaching assistants.
-
-I have also given lectures on Vision Transformers as part of TU Delft computer vision courses, including CS4245 Seminar Computer Vision by Deep Learning and DSAIT4125 Computer Vision.
-
-In addition to teaching, I supervise student research projects at both MSc and BSc level. Topics have included implicit neural representations, optical flow, image segmentation, diffusion techniques, implicit depth, and the real-world generalization of optical flow models.
-
-
 ### News
 
 #### 2026
