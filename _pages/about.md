@@ -1,4 +1,3 @@
-
 ---
 permalink: /
 title: "About me"
@@ -8,7 +7,6 @@ redirect_from:
 - /about/
 - /about.html
 ---
-
 
 Welcome to my academic web page! My name is Alexander Gielisse, though I usually go by Sander. I am a PhD Candidate at Delft University of Technology, where I work at the Computer Vision Lab within the Pattern Recognition and Bioinformatics group.
 
