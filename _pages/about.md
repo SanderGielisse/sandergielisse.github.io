@@ -19,6 +19,7 @@ On this page, you can find more information about my research interests, publica
 ### News
 
 #### 2026
+* Paper [On the Real-World Generalisability of Optical Flow Models](https://arxiv.org/abs/2607.10470) accepted to ECCV 2026.
 * I served as Head TA for DSAIT4005 Machine and Deep Learning.
 * I gave lectures on Vision Transformers as part of the TU Delft course DSAIT4125 Computer Vision.
 * I supervised Soumen Sinha on learning transformations from data.
